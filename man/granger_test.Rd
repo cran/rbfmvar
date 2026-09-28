@@ -26,8 +26,10 @@ A list of class \code{"rbfmvar_granger"} containing:
 }
 \description{
 Tests for Granger non-causality in the RBFM-VAR framework using
-  a modified Wald statistic. The test is asymptotically chi-squared under
-  the null hypothesis, regardless of the integration order of the variables.
+  the modified Wald statistic of Chang (2000, eq. 20). Under the null its
+  limit distribution is a mixture of chi-square variates bounded above by
+  the chi-square distribution with q degrees of freedom (Theorem 2), so the
+  chi-square p-value is conservative.
 }
 \details{
 The Granger non-causality hypothesis is:
@@ -67,7 +69,7 @@ print(test2)
 \references{
 Chang, Y. (2000). Vector Autoregressions with Unknown Mixtures of I(0), I(1),
 and I(2) Components. \emph{Econometric Theory}, 16(6), 905-926.
-\doi{10.1017/S0266466600166071}
+\doi{10.1017/S0266466600166058}
 
 Toda, H. Y., & Yamamoto, T. (1995). Statistical Inference in Vector
 Autoregressions with Possibly Integrated Processes. \emph{Journal of
